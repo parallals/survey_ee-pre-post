@@ -1,0 +1,63 @@
+{
+  "locale": "es",
+  "pages": [
+    {
+      "name": "Consentimiento",
+      "title": "Consentimiento Informado",
+      "elements": [
+        {
+          "type": "html",
+          "name": "textoConsentimiento",
+          "html": "<p>Aquí van los términos y condiciones.</p>"
+        },
+        {
+          "type": "checkbox",
+          "name": "aceptaConsentimiento",
+          "titleLocation": "hidden",
+          "isRequired": true,
+          "requiredErrorText": "Debes aceptar el consentimiento para continuar.",
+          "choices": [
+            {
+              "value": "acepto",
+              "text": "Acepto el consentimiento informado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DatosPersonales",
+      "title": "Datos personales",
+      "elements": [
+        {
+          "type": "text",
+          "name": "nombre",
+          "title": "Nombre",
+          "isRequired": true
+        },
+        {
+          "type": "text",
+          "name": "edad",
+          "title": "Edad",
+          "inputType": "number",
+          "min": 0,
+          "max": 120,
+          "isRequired": true
+        },
+        {
+          "type": "text",
+          "name": "correo",
+          "title": "Correo",
+          "inputType": "email",
+          "isRequired": true,
+          "validators": [
+            {
+              "type": "email",
+              "text": "Ingresa un correo válido."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

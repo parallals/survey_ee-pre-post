@@ -1,0 +1,88 @@
+{
+  "locale": "es",
+  "title": "Peak Oil",
+  "showProgressBar": "top",
+  "showCompletePage": false,
+  "pages": [
+    {
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "hubbert",
+          "isRequired": true,
+          "title": "¿Quién fue Marion King Hubbert?",
+          "choices": [
+            "Abogado que estudió sobre el impacto del petróleo en el medio ambiente",
+            "Geofísico que trabajó para distintas petroleras y formuló una teoría sobre la producción de petróleo",
+            "Un importante inversionista de la empresa Shell Oil."
+          ],
+          "correctAnswer": "Geofísico que trabajó para distintas petroleras y formuló una teoría sobre la producción de petróleo"
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "forma_curva",
+          "isRequired": true,
+          "title": "¿Qué forma tiene la curva de producción, acorde a la teoría de \"Peak Oil\"?",
+          "choices": [
+            "Una función lineal",
+            "Una campana",
+            "Una función exponencial"
+          ],
+          "correctAnswer": "Una campana"
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "tasa_recuperacion",
+          "isRequired": true,
+          "title": "¿Qué es la tasa de recuperación de un recurso?",
+          "choices": [
+            "Qué tan rápido se renueva",
+            "Cuánto se extrae cada año",
+            "Cuánto dinero se recupera al venderlo"
+          ],
+          "correctAnswer": "Qué tan rápido se renueva"
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "anio_peak",
+          "isRequired": true,
+          "title": "¿En qué año predijo Hubbert que se llegaría al Peak?",
+          "choices": [
+            "1956",
+            "2008",
+            "1970"
+          ],
+          "correctAnswer": "1970"
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "type": "radiogroup",
+          "name": "ejes_modelo",
+          "isRequired": true,
+          "title": "¿Cuáles son los dos ejes del modelo de Peak Oil? (Eje x e y, respectivamente)",
+          "choices": [
+            "Petróleo Extraído y Retorno Energético",
+            "Tiempo y Petróleo Extraído",
+            "Yacimientos a Explotar y Petróleo Extraído"
+          ],
+          "correctAnswer": "Tiempo y Petróleo Extraído"
+        }
+      ]
+    }
+  ]
+}
