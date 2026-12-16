@@ -151,7 +151,7 @@ export default function App() {
 
       <p>
         Y además si quieres saber más sobre el tema, puedes ver más cosas aquí: <br/>
-        
+        +-
       </p>
     </Mensaje>
   );
